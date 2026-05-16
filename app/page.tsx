@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import Navbar from "@/components/Navbar";
 
 export const metadata: Metadata = {
   title: "Zoomlink Trading Limited — B2B Distribution & Industrial Platform",
@@ -86,7 +85,6 @@ const highlights = [
 export default function Home() {
   return (
     <>
-      <Navbar />
       <main>
         {/* Hero */}
         <Hero />

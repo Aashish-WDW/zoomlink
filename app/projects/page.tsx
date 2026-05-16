@@ -1,4 +1,3 @@
-import Navbar from "@/components/Navbar";
 import PageHero from "@/components/PageHero";
 import CurrentProjects from "@/components/CurrentProjects";
 import Footer from "@/components/Footer";
@@ -10,7 +9,6 @@ export const metadata = {
 export default function ProjectsPage() {
   return (
     <>
-      <Navbar />
       <main>
         <PageHero
           badge="Current Operations"

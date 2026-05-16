@@ -1,4 +1,3 @@
-import Navbar from "@/components/Navbar";
 import PageHero from "@/components/PageHero";
 import UpcomingProjects from "@/components/UpcomingProjects";
 import Footer from "@/components/Footer";
@@ -10,7 +9,6 @@ export const metadata = {
 export default function UpcomingPage() {
   return (
     <>
-      <Navbar />
       <main>
         <PageHero
           badge="Growth Pipeline"

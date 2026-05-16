@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import Navbar from "@/components/Navbar";
 
 export const metadata: Metadata = {
   title: "About — Zoomlink Trading Limited",
@@ -43,7 +42,6 @@ const SaudiFlag = () => (
 export default function AboutPage() {
   return (
     <>
-      <Navbar />
       <main>
         <PageHero
           badge="Our Story"

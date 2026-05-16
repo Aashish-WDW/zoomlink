@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Navbar from "@/components/Navbar";
 import PageHero from "@/components/PageHero";
 import Footer from "@/components/Footer";
 
@@ -52,7 +51,6 @@ const offices = [
 export default function ContactPage() {
   return (
     <>
-      <Navbar />
       <main>
         <PageHero
           badge="Get in Touch"

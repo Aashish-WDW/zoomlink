@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Navbar from "@/components/Navbar";
 import PageHero from "@/components/PageHero";
 import JanoubSection from "@/components/JanoubSection";
 import Footer from "@/components/Footer";
@@ -47,7 +46,6 @@ const maftolImages = [
 export default function PartnersPage() {
   return (
     <>
-      <Navbar />
       <main>
         <PageHero
           badge="Strategic Alliances"
